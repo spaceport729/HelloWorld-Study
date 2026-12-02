@@ -1,6 +1,6 @@
 {
  "_about": "US State Department travel advisory levels for US citizens: 1 exercise normal precautions, 2 increased caution, 3 reconsider travel, 4 do not travel. Read from travel.state.gov on 2026-10-09; 'issued' is each advisory's own date. Advisories change: check travel.state.gov before booking.",
- "checked": "2026-12-01",
+ "checked": "2026-12-02",
  "source": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories.html",
  "countries": {
   "004": {
@@ -197,7 +197,7 @@
   },
   "232": {
    "level": 2,
-   "issued": "2023-07-31"
+   "issued": "2026-12-01"
   },
   "233": {
    "level": 1,
@@ -225,7 +225,7 @@
   },
   "262": {
    "level": 2,
-   "issued": "2025-03-06"
+   "issued": "2026-12-01"
   },
   "266": {
    "level": 2,
@@ -262,7 +262,7 @@
   },
   "320": {
    "level": 3,
-   "issued": "2026-03-12"
+   "issued": "2026-12-01"
   },
   "324": {
    "level": 2,
@@ -274,7 +274,7 @@
   },
   "332": {
    "level": 4,
-   "issued": "2026-07-10"
+   "issued": "2026-12-01"
   },
   "340": {
    "level": 3,
@@ -570,7 +570,7 @@
   },
   "716": {
    "level": 2,
-   "issued": "2023-06-27"
+   "issued": "2026-12-01"
   },
   "724": {
    "level": 2,
